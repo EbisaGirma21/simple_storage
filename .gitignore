@@ -1,0 +1,6 @@
+artifacts/
+cache/
+out/
+build/
+node_modules/
+.env
